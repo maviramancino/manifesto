@@ -1,14 +1,15 @@
 :root {
-  --bg: #fbfaf7;
-  --fg: #202124;
-  --muted: #62666d;
-  --accent: #1f3a5f;
-  --rule: #e0dcd3;
-  --serif: Charter, "Bitstream Charter", "Sitka Text", Cambria, "Iowan Old Style", "Palatino Linotype", Georgia, serif;
-  --sans: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --bg: #fcfcfa;
+  --fg: #1c1e21;
+  --muted: #565b63;     /* contrasto > 6:1 sullo sfondo */
+  --accent: #1b3a64;
+  --rule: #e3e1da;
+  /* Sans-serif di sistema: ogni dispositivo usa il proprio font più curato.
+     "Inter" è usato se installato, ma non viene scaricato nulla. */
+  --sans: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", "Noto Sans", Arial, sans-serif;
 }
 @media (prefers-color-scheme: dark) {
-  :root { --bg: #16181b; --fg: #e9e7e2; --muted: #a3a6ad; --accent: #9bbbe6; --rule: #32353b; }
+  :root { --bg: #15171a; --fg: #e8e8e5; --muted: #a9adb4; --accent: #a3c2ee; --rule: #32353b; }
 }
 
 * { box-sizing: border-box; }
@@ -17,47 +18,62 @@ body {
   margin: 0;
   background: var(--bg);
   color: var(--fg);
-  font-family: var(--serif);
+  font-family: var(--sans);
   /* il corpo del testo cresce con la larghezza dello schermo */
-  font-size: clamp(1.0625rem, 0.98rem + 0.4vw, 1.3rem);
-  line-height: 1.7;
-  hyphens: auto;
-  -webkit-hyphens: auto;
+  font-size: clamp(1.0625rem, 0.99rem + 0.35vw, 1.25rem);
+  line-height: 1.65;
+  font-kerning: normal;
+  font-feature-settings: "kern", "liga", "calt";
+  -webkit-font-smoothing: antialiased;
   text-rendering: optimizeLegibility;
+  hyphens: manual;           /* niente parole spezzate nei caratteri sans */
+  overflow-wrap: break-word;
 }
 
-/* colonna centrale fluida: mai troppo stretta, mai oltre ~68 caratteri */
+/* colonna centrale fluida: ~64 caratteri per riga, il valore ideale per i sans */
 .page {
-  width: min(100% - 2.5rem, 68ch);
+  width: min(100% - 2.5rem, 64ch);
   margin-inline: auto;
   padding-block: clamp(2rem, 6vw, 4.5rem);
 }
 
-.masthead { margin-bottom: clamp(2rem, 5vw, 3.5rem); padding-bottom: clamp(1.25rem, 3vw, 2rem); border-bottom: 1px solid var(--rule); }
-.kicker { margin: 0 0 .9rem; font: 600 .75em/1 var(--sans); letter-spacing: .12em; text-transform: uppercase; color: var(--accent); }
-h1 { margin: 0; font-size: clamp(1.65rem, 1.2rem + 2.2vw, 2.6rem); line-height: 1.15; font-weight: 700; text-wrap: balance; hyphens: manual; }
-.date { margin: .9rem 0 0; color: var(--muted); font-style: italic; font-size: .92em; }
+.masthead { margin-bottom: clamp(2rem, 5vw, 3.25rem); padding-bottom: clamp(1.25rem, 3vw, 2rem); border-bottom: 1px solid var(--rule); }
+.kicker { margin: 0 0 .9rem; font-size: .78em; font-weight: 600; line-height: 1; letter-spacing: .1em; text-transform: uppercase; color: var(--accent); }
+h1 { margin: 0; font-size: clamp(1.6rem, 1.15rem + 2vw, 2.45rem); line-height: 1.18; font-weight: 700; letter-spacing: -.015em; text-wrap: balance; }
+.date { margin: 1rem 0 0; color: var(--muted); font-size: .92em; }
 
-h2 { margin: clamp(2.2rem, 5vw, 3.2rem) 0 .7rem; font-size: clamp(1.25rem, 1.05rem + 1vw, 1.65rem); line-height: 1.25; color: var(--accent); text-wrap: balance; hyphens: manual; }
-p { margin: 0 0 1.1em; }
+h2 { margin: clamp(2.4rem, 5vw, 3.2rem) 0 .75rem; font-size: clamp(1.2rem, 1.02rem + .9vw, 1.55rem); line-height: 1.28; font-weight: 650; letter-spacing: -.01em; color: var(--accent); text-wrap: balance; }
+p { margin: 0 0 1.05em; text-wrap: pretty; }
+em { font-style: italic; }
+
+/* collegamenti: sempre riconoscibili, con focus ben visibile */
+a { color: var(--accent); text-decoration: underline; text-decoration-thickness: .08em; text-underline-offset: .18em; }
+a:hover { text-decoration-thickness: .14em; }
+a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 2px; }
 
 /* elenchi a), b), c) */
-ol.lettered { list-style: none; margin: 0 0 1.3em; padding: 0; counter-reset: lett; }
-ol.lettered > li { counter-increment: lett; position: relative; padding-left: 2em; margin-bottom: .55em; }
-ol.lettered > li::before { content: counter(lett, lower-alpha) ")"; position: absolute; left: 0; font-weight: 700; color: var(--accent); }
+ol.lettered { list-style: none; margin: 0 0 1.4em; padding: 0; counter-reset: lett; }
+ol.lettered > li { counter-increment: lett; position: relative; padding-left: 2.1em; margin-bottom: .6em; text-wrap: pretty; }
+ol.lettered > li::before { content: counter(lett, lower-alpha) ")"; position: absolute; left: 0; font-weight: 650; color: var(--accent); font-variant-numeric: tabular-nums; }
 
-/* note a piè di pagina */
-.footnotes { margin-top: 2.5rem; padding-top: 1rem; border-top: 1px solid var(--rule); font-size: .88em; line-height: 1.55; color: var(--muted); }
-.footnotes ol { padding-left: 1.4em; }
+/* riferimenti e note a piè di pagina */
+sup { line-height: 0; }
+a.footnote { padding: 0 .2em; text-decoration: none; font-weight: 600; }
+a.footnote:hover { text-decoration: underline; }
+.footnotes { margin-top: 3rem; padding-top: 1.1rem; border-top: 1px solid var(--rule); font-size: .86em; line-height: 1.55; color: var(--muted); }
+.footnotes ol { margin: 0; padding-left: 1.5em; }
+.footnotes li { margin-bottom: .6em; }
 .footnotes p { margin: 0; }
+a.reversefootnote { text-decoration: none; padding-left: .25em; }
 
 /* firmatari: elenco numerato, colonne che si adattano da sole alla larghezza */
-.firmatari { margin: 1rem 0 0; padding: 0 0 0 2.4em; column-width: 15rem; column-gap: 2rem; font-size: .92em; line-height: 1.5; hyphens: manual; }
-.firmatari li { break-inside: avoid; padding: .18em 0 .18em .2em; }
-.firmatari li::marker { color: var(--muted); font-size: .9em; }
+.firmatari { margin: 1.1rem 0 0; padding: 0 0 0 2.6em; column-width: 15rem; column-gap: 2rem; font-size: .93em; line-height: 1.45; font-variant-numeric: tabular-nums; }
+.firmatari li { break-inside: avoid; padding: .2em 0 .2em .15em; }
+.firmatari li::marker { color: var(--muted); font-size: .88em; }
 
 @media print {
   body { background: #fff; color: #000; font-size: 11pt; }
   .page { width: 100%; padding: 0; }
   :root { --accent: #000; --muted: #333; }
+  a { text-decoration: none; }
 }
