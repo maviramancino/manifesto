@@ -10,10 +10,7 @@ La valutazione dell'attività di ricerca svolge un ruolo cruciale nella vita acc
 
 Il gruppo scientifico-disciplinare *Metodi matematici dell'economia e delle scienze attuariali e finanziarie* ha nei metodi matematici il suo tratto metodologico essenziale, ma aggiorna i suoi strumenti e affronta nuovi problemi ibridando approcci e discipline diverse.
 
-Le/I firmatarie/i di questo documento, nella convinzione che la valutazione della ricerca non possa ridursi a facili automatismi, ritengono importante condividere alcuni principî e suggerimenti utili per la valutazione dell'attività di ricerca nel GSD 13/STAT-04. Qui trattiamo solo di alcuni, che crediamo importanti non solo in relazione alla normativa per le procedure concorsuali. Le proposte sono state ordinate secondo il grado di condivisione rilevato nell'indagine.
-
-Questo documento nasce dal lavoro condiviso di numerosi docenti di prima fascia del SSD STAT-04/A, mediante un'indagine approfondita e ampiamente partecipata.
-{: .nota}
+Le/I firmatarie/i di questo documento, nella convinzione che la valutazione della ricerca non possa ridursi a facili automatismi, ritengono importante condividere alcuni principî e suggerimenti utili per la valutazione dell'attività di ricerca nel GSD 13/STAT-04. Qui trattiamo solo di alcuni, che crediamo importanti non solo in relazione alla normativa per le procedure concorsuali. Le proposte sono state ordinate secondo il grado di condivisione rilevato nell'indagine.[^nota-asterisco]
 
 ## Collocazione editoriale e coerenza con il SSD
 
@@ -22,12 +19,9 @@ L'importanza della valutazione della collocazione editoriale di una pubblicazion
 Nella valutazione della collocazione editoriale di una pubblicazione sono da ritenersi utili:
 
 1. elenchi ragionati di riviste, organizzati per fasce, quali l'ABS Journal Ranking;
-1. posizionamento relativo di una rivista all'interno di un'area omogenea, quale un codice ASJC (*All Science Journal Classification*) o altro sistema che si ritenga coerente con il settore;
+1. posizionamento relativo di una rivista all'interno di un'area omogenea, quale un codice ASJC[^asjc] o altro sistema che si ritenga coerente con il settore;[^indici]
 1. qualità del processo editoriale della rivista, con specifico riferimento al tasso di accettazione e alla reputazione dell'*Editorial Board*.
 {: .lettered}
-
-Nella consultazione di database generalisti come Web of Science o Scopus, va posta attenzione al tipo di indice che determina la graduatoria (e.g., CiteScore conta le citazioni attribuendo lo stesso peso a qualsiasi fonte; SJR le pondera in base al prestigio).
-{: .nota}
 
 Per la valutazione della coerenza con il SSD sono elementi utili:
 
@@ -61,8 +55,12 @@ La stesura di un bando per una procedura valutativa influenza il processo succes
 
 ## Firmatari
 
-<ul class="firmatari">
+<ol class="firmatari">
 {%- for f in site.data.firmatari %}
   <li>{{ f }}</li>
 {%- endfor %}
-</ul>
+</ol>
+
+[^nota-asterisco]: Questo documento nasce dal lavoro condiviso di numerosi docenti di prima fascia del SSD STAT-04/A, mediante un'indagine approfondita e ampiamente partecipata.
+[^asjc]: *All Science Journal Classification*.
+[^indici]: Nella consultazione di database generalisti come Web of Science o Scopus, va posta attenzione al tipo di indice che determina la graduatoria (e.g., CiteScore conta le citazioni attribuendo lo stesso peso a qualsiasi fonte; SJR le pondera in base al prestigio).
