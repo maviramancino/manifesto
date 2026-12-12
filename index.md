@@ -18,8 +18,8 @@ L'importanza della valutazione della collocazione editoriale di una pubblicazion
 
 Nella valutazione della collocazione editoriale di una pubblicazione sono da ritenersi utili:
 
-1. elenchi ragionati di riviste, organizzati per fasce, quali l'ABS Journal Ranking;
-1. posizionamento relativo di una rivista all'interno di un'area omogenea, quale un codice ASJC[^asjc] o altro sistema che si ritenga coerente con il settore;[^indici]
+1. elenchi ragionati di riviste, organizzati per fasce, quali l'[ABS Journal Ranking](https://journalranking.org);
+1. posizionamento relativo di una rivista all'interno di un'area omogenea, quale un codice [ASJC](https://www.elsevier.support/scopus/answer/what-are-scopus-subject-area-categories-and-asjc-codes) o altro sistema che si ritenga coerente con il settore;[^indici] 
 1. qualità del processo editoriale della rivista, con specifico riferimento al tasso di accettazione e alla reputazione dell'*Editorial Board*.
 {: .lettered}
 
@@ -62,5 +62,4 @@ La stesura di un bando per una procedura valutativa influenza il processo succes
 </ol>
 
 [^nota-asterisco]: Questo documento nasce dal lavoro condiviso di numerosi docenti di prima fascia del SSD STAT-04/A, mediante un'indagine approfondita e ampiamente partecipata.
-[^asjc]: *All Science Journal Classification*.
 [^indici]: Nella consultazione di database generalisti come Web of Science o Scopus, va posta attenzione al tipo di indice che determina la graduatoria (e.g., CiteScore conta le citazioni attribuendo lo stesso peso a qualsiasi fonte; SJR le pondera in base al prestigio).
