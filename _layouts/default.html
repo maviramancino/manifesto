@@ -7,34 +7,13 @@
   {% seo %}
 </head>
 <body>
-  <a class="skip" href="#contenuto">Vai al contenuto</a>
-  <header class="site-header">
-    <div class="wrap">
-      <p class="kicker">Documento condiviso · GSD 13/STAT-04/A</p>
+  <main class="page">
+    <header class="masthead">
+      <p class="kicker">GSD 13/STAT-04/A</p>
       <h1>{{ page.title | default: site.title }}</h1>
       {% if page.date_label %}<p class="date">{{ page.date_label }}</p>{% endif %}
-    </div>
-  </header>
-
-  <div class="wrap layout">
-    <nav class="toc" aria-label="Indice">
-      <ul>
-        <li><a href="#premessa">Premessa</a></li>
-        <li><a href="#collocazione-editoriale">Collocazione editoriale</a></li>
-        <li><a href="#contributo-individuale">Contributo e autonomia</a></li>
-        <li><a href="#suggerimenti-pratici">Suggerimenti pratici</a></li>
-        <li><a href="#firmatari">Firmatari</a></li>
-      </ul>
-    </nav>
-    <main id="contenuto">
-      {{ content }}
-    </main>
-  </div>
-
-  <footer class="site-footer">
-    <div class="wrap">
-      <p>Documento del {{ page.date_label | default: "29 novembre 2026" }}. Testo a cura dei firmatari.</p>
-    </div>
-  </footer>
+    </header>
+    {{ content }}
+  </main>
 </body>
 </html>
