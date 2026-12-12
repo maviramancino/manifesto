@@ -1,0 +1,26 @@
+title: "Manifesto per la valutazione della ricerca nel GSD 13/STAT-04/A"
+description: "Principi e suggerimenti per la valutazione dell'attività di ricerca nel GSD Metodi matematici dell'economia e delle scienze attuariali e finanziarie."
+lang: it
+# Per un project site (https://<utente>.github.io/<repo>) imposta baseurl: "/<repo>"
+# Per un user site (https://<utente>.github.io) lascia baseurl vuoto.
+baseurl: ""
+url: ""   # es. "https://utente.github.io"
+
+markdown: kramdown
+kramdown:
+  input: GFM
+  smart_quotes: ["apos", "apos", "quot", "quot"]
+
+plugins:
+  - jekyll-seo-tag
+
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: default
+
+exclude:
+  - README.md
+  - Gemfile.lock
+  - vendor
