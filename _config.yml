@@ -3,8 +3,8 @@ description: "Principi e suggerimenti per la valutazione dell'attività di ricer
 lang: it
 # Per un project site (https://<utente>.github.io/<repo>) imposta baseurl: "/<repo>"
 # Per un user site (https://<utente>.github.io) lascia baseurl vuoto.
-baseurl: ""
-url: ""   # es. "https://utente.github.io"
+baseurl: "/manifesto"
+url: "https://maviramancino.github.io"
 
 markdown: kramdown
 kramdown:
