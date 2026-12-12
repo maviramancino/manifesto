@@ -46,12 +46,15 @@ ol.lettered { list-style: none; margin: 0 0 1.3em; padding: 0; counter-reset: le
 ol.lettered > li { counter-increment: lett; position: relative; padding-left: 2em; margin-bottom: .55em; }
 ol.lettered > li::before { content: counter(lett, lower-alpha) ")"; position: absolute; left: 0; font-weight: 700; color: var(--accent); }
 
-/* note: paragrafi discreti, senza link */
-p.nota { margin: -.2em 0 1.4em; padding-left: 1em; border-left: 3px solid var(--rule); color: var(--muted); font-size: .88em; line-height: 1.55; }
+/* note a piè di pagina */
+.footnotes { margin-top: 2.5rem; padding-top: 1rem; border-top: 1px solid var(--rule); font-size: .88em; line-height: 1.55; color: var(--muted); }
+.footnotes ol { padding-left: 1.4em; }
+.footnotes p { margin: 0; }
 
-/* firmatari: colonne che si adattano da sole alla larghezza */
-.firmatari { list-style: none; margin: 1rem 0 0; padding: 0; column-width: 14rem; column-gap: 2rem; font-size: .92em; line-height: 1.5; hyphens: manual; }
-.firmatari li { break-inside: avoid; padding: .18em 0; }
+/* firmatari: elenco numerato, colonne che si adattano da sole alla larghezza */
+.firmatari { margin: 1rem 0 0; padding: 0 0 0 2.4em; column-width: 15rem; column-gap: 2rem; font-size: .92em; line-height: 1.5; hyphens: manual; }
+.firmatari li { break-inside: avoid; padding: .18em 0 .18em .2em; }
+.firmatari li::marker { color: var(--muted); font-size: .9em; }
 
 @media print {
   body { background: #fff; color: #000; font-size: 11pt; }
